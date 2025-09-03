@@ -1,0 +1,422 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(91, 76, 58, 0.419) !important;
+}
+
+.img1 {
+    border-radius: 30px;
+}
+
+.focus-box:focus {
+    border: 2px solid #a78224;
+    /* Bootstrap green */
+    border-radius: 4px;
+    padding: 6px 12px;
+    transition: 0.3s;
+}
+
+.h2-nav1 {
+    text-shadow: 2px 2px 1px rgb(153, 122, 51);
+}
+
+i {
+    font-size: 50px;
+    color: #b591359a;
+}
+
+i:hover {
+    color: #30250a;
+
+}
+
+.ca1 {
+    background: linear-gradient(to bottom, #9d62154c, #5c4222bc);
+
+}
+
+.p2 {
+    font-style: italic;
+
+    font-size: 35px;
+
+}
+
+.ca2 {
+    background-color: #6b51289f !important;
+    /* box-shadow: 5px 5px 15px 10px rgb(139, 138, 138); */
+
+}
+
+.i1 {
+    font-size: 20px;
+    margin-left: auto;
+    color: #97770d8f;
+}
+
+b {
+    color: #a7830da6;
+}
+
+
+.pic {
+    width: 100%;
+    height: 400px;
+    background-image: url(../images/pic6.png);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+}
+
+.pt,
+h4 {
+    font-size: 25px !important;
+    font-style: italic;
+    background: linear-gradient(to bottom, #43371dc8, #97770d66);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+
+.p3 {
+    font-size: 28px !important;
+
+}
+
+
+.c1 {
+    background-color: #6b51289f !important;
+}
+
+h5 {
+    font-size: 35px !important;
+    font-style: italic;
+}
+
+.ca3 {
+    font-size: 40px;
+    font-style: italic;
+    background-color: #6b51289f !important;
+}
+
+.ca4 {
+    background: linear-gradient(to bottom, #9d62154c, #5c4222bc);
+
+}
+
+.p-pop {
+    font-size: 35px;
+    font-style: italic;
+}
+
+.ca5 {
+    box-shadow: 10px 10px 15px rgb(92, 81, 73) !important;
+}
+
+p,
+span,
+h2 {
+    text-transform: capitalize;
+}
+
+.ca5::after {
+    content: " ";
+    position: absolute;
+    width: 0;
+    height: 0;
+    left: 0;
+    top: 0;
+    background-color: #af851b24;
+
+}
+
+.ca5:hover::after {
+
+
+    width: 100%;
+    height: 100%;
+    transition: 1.2s;
+
+}
+
+.ca5::before {
+    content: " ";
+    position: absolute;
+    width: 0;
+    height: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #af851b24;
+}
+
+.ca5:hover::before {
+
+
+    width: 100%;
+    height: 100%;
+    transition: 1.2s;
+
+}
+
+.c1,
+.ca2 {
+    font-style: italic;
+    font-weight: bold;
+
+}
+
+span {
+    margin-left: 120px;
+}
+
+.overlay {
+    background-color: #191818c5;
+}
+
+.h5-o {
+    font-size: 19px !important;
+    color: rgba(255, 255, 255, 0.625) !important;
+}
+
+.i-clc {
+    font-size: 16px !important;
+    color: rgba(255, 255, 255, 0.679) !important;
+
+}
+
+.imgtoptop {
+    margin-top: 120px;
+
+}
+
+.divall:hover {
+    transform: scale(.9);
+    transition: .6s;
+}
+
+.divall:hover .h5-o {
+    transform: translateY(20px);
+    transition: .5s;
+
+}
+
+.divall:hover .i-clc {
+    transform: translateY(20px);
+    transition: .5s;
+
+}
+
+.imgtop {
+    border-radius: 30px !important;
+}
+
+.pp2 {
+    margin-top: -13px;
+    letter-spacing: 1px;
+    font-size: 15px;
+}
+
+.pp1 {
+    letter-spacing: 1px;
+    font-size: 15px;
+}
+
+.tit {
+    background: linear-gradient(to bottom, #2c2412c8, #6d570e66);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+
+
+
+
+.progress-animated {
+    width: 0;
+    animation-name: growProgress;
+    animation-duration: 3s;
+    animation-fill-mode: forwards;
+}
+
+@keyframes growProgress {
+    from {
+        width: 50%;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+
+
+.sh:hover .imm {
+    transform: scale(1.04);
+    transition: .4s;
+
+}
+
+.p-news {
+    background: linear-gradient(to bottom, #2c2412c8, #6d570e66);
+    font-size: 45px;
+    font-weight: bold;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+
+}
+
+.card.sh {
+    box-shadow: 10px 10px 15px rgb(113, 98, 88) !important;
+}
+
+
+
+
+.span2 {
+    display: inline-block;
+    width: 230px;
+    height: 240px;
+    margin: 6px;
+    background-color: #ffffff;
+    /* text-shadow: 1px 2px 2px black; */
+    border: 2px solid rgb(57, 52, 43) !important;
+    box-shadow: 10px 8px 14px 2px rgb(118, 117, 117);
+}
+
+.span2:hover {
+    transform: scale(1.02);
+    cursor: pointer;
+}
+
+.ps2 {
+    color: #2b54a5 !important;
+    font-size: 22px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.di {
+    /* box-shadow: 2px 2px 12px 5px rgba(227, 223, 223, 0.755); */
+}
+
+
+
+
+.is2 {
+    font-size: 60px;
+    color: white;
+    transform: translateZ(10px);
+    text-shadow: 2px 2px 10px rgb(255, 244, 244);
+}
+
+
+.span2:nth-child(1) .is2 {
+    color: #144a63;
+}
+
+.span2:nth-child(2) .is2 {
+    color: #26a756;
+}
+
+.span2:nth-child(3) .is2 {
+    color: #144a63;
+}
+
+.span2:nth-child(4) .is2 {
+    color: #d1547eb4;
+}
+
+
+
+.light {
+    background-color: rgba(0, 0, 0, 0.404);
+    padding-top: 30px;
+    border-radius: 5px;
+}
+
+ 
+.immg {
+    box-shadow: 3px 2px 5px 1px rgba(255, 254, 254, 0.921);
+    border-radius: 50px ;
+}
+
+
+.spp {
+    margin-left: 15px;
+    font-size: 20px;
+    font-style: italic;
+
+}
+
+.finish {
+    background-color: #0d0d0dd7;
+}
+
+.hrr {
+    color: white;
+}
+
+.aa{
+    margin-left: 200px;
+    width: 130px;
+}
+
+ 
+
+.pcopy {
+
+    background: linear-gradient(to right, #4e3e18c8, #876e1a66);
+    font-size: 45px;
+    font-weight: bold;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+.dmid{
+    
+    color: #906f1a;
+     
+
+
+}
+@media (max-width: 567px) {
+  #photo {
+    clip-path: none !important;
+    height: auto !important;
+  }
+
+  #photo img {
+    object-fit: contain !important;
+    height: auto !important;
+  }
+}
+
+ 
+@media (max-width: 567px) {
+    .ca5{
+        text-align: center;
+    }
+    .ca5 h4{
+        margin-left: -280px !important;
+    }
+     .ca5 p{
+        margin-left: -10px !important;
+    }
+     .ca5 .h4-4{
+        margin-left: -210px !important;
+    }
+    .ca5 .h4-44{
+        margin-left: -260px !important;
+    }
+
+
+}
